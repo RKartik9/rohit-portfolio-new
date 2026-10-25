@@ -6,7 +6,7 @@ import { projects } from "@/content/projects";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected projects by Rohit Kartik: RoboViewer, RoboGPT, Kosha, Bazaarly, HousieCo and client portfolios.",
+    "Selected projects by Rohit Kartik: RoboViewer, RoboViewer Landing, RoboGPT, Kosha, Bazaarly, HousieCo and client portfolios.",
   alternates: { canonical: "/work" },
 };
 

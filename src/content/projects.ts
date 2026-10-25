@@ -62,6 +62,48 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "roboviewer-landing",
+    title: "RoboViewer Landing",
+    client: "Orangewood Labs",
+    year: "2026",
+    url: "https://roboviewer-website.vercel.app",
+    role: "Design & development",
+    category: "Marketing site",
+    summary:
+      "A scroll-driven marketing site for RoboViewer. The centrepiece is a Universal Robots UR10e, loaded from its real URDF, running a vacuum pick-and-place as you scroll.",
+    tags: ["3D", "Scroll animation", "Landing page"],
+    stack: ["React", "TypeScript", "Vite", "Three.js", "React Three Fiber", "GSAP", "Tailwind CSS"],
+    metrics: [
+      { value: "UR10e", label: "Real URDF, in the browser" },
+      { value: "9.6 → 1.5 MB", label: "Robot meshes, compressed" },
+      { value: "Scroll", label: "Drives the robot" },
+    ],
+    problem:
+      "Robot simulation software is hard to sell with screenshots. The page had to show what RoboViewer does, a robot running a real program, without asking anyone to install anything.",
+    solution:
+      "A single page built around a pinned 3D scene: scrolling scrubs one GSAP timeline that drives the UR10e's joints, the vacuum gripper and the camera through a full pick-and-place. The sections that follow walk through building a workcell, visual programming and the robot library, ending in early-access and demo CTAs.",
+    highlights: [
+      {
+        title: "Scroll-scrubbed robot",
+        body: "One timeline, exactly one unit long, so every tween position is also a scroll fraction. Scrubbing backwards gives the same result as forwards.",
+      },
+      {
+        title: "Real robot model",
+        body: "The UR10e URDF from RoboViewer, with joint poses solved offline by IK and meshes converted to meshopt-compressed glTF.",
+      },
+      {
+        title: "Renders on demand",
+        body: "The canvas is lazy-loaded, mounts only near the viewport and draws a frame only when the timeline moves.",
+      },
+      {
+        title: "Graceful fallbacks",
+        body: "Smooth scrolling is desktop only, reduced motion gets a still frame, and browsers without WebGL get a one-line notice.",
+      },
+    ],
+    cover: "/projects/roboviewer-landing/cover.jpg",
+    featured: false,
+  },
+  {
     slug: "robogpt",
     title: "RoboGPT",
     client: "Orangewood Labs",
