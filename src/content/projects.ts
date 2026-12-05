@@ -188,6 +188,48 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "gta-ncr",
+    title: "GTA NCR",
+    client: "Personal project",
+    year: "2026",
+    url: "https://gta.rohitkartik.in",
+    role: "Design & development",
+    category: "Browser game",
+    summary:
+      "Drive through real Delhi in your browser: about 240 km² of it, from the Red Fort to Hauz Khas, built street by street from OpenStreetMap. Day and night, GPS, real car sounds and your own music. No install, no sign-up.",
+    tags: ["3D", "Game", "WebGPU"],
+    stack: ["TypeScript", "Three.js", "WebGPU", "Rapier", "Vite", "OpenStreetMap", "Web Audio"],
+    metrics: [
+      { value: "240 km²", label: "Of real Delhi" },
+      { value: "5", label: "Cars and a bike" },
+      { value: "0", label: "Installs needed" },
+    ],
+    problem:
+      "Open-world driving games mean big downloads and made-up cities. I wanted to drive the streets I actually know, Connaught Place, India Gate, Lutyens' Delhi, straight from a link.",
+    solution:
+      "OpenStreetMap is baked into 1 km tiles of roads, buildings, parks and trees that stream in around the car. On top sits a real vehicle simulation, a day-night cycle, GPS routing that respects one-way streets, and an on-foot mode with physics-driven people. A second map covers South Bombay.",
+    highlights: [
+      {
+        title: "A real city, streamed",
+        body: "Map cells load and unload as you drive, cut into 200 m chunks with haze hiding the draw distance. Landmarks like CP's colonnades and India Gate are built in.",
+      },
+      {
+        title: "Physics that feels right",
+        body: "Rapier ray-cast suspension with a custom tyre model: wheelspin, ABS, weight transfer, handbrake turns, burnouts and drifts.",
+      },
+      {
+        title: "Day, night and sound",
+        body: "A 24-minute day with street lamps, shop signs and headlights after dark. Recorded engine and tyre sounds, plus YouTube music from any link.",
+      },
+      {
+        title: "Runs anywhere",
+        body: "WebGPU with a WebGL 2 fallback, four quality presets, a resolution governor, controller support and progress saved in the browser.",
+      },
+    ],
+    cover: "/projects/gta-ncr/cover.jpg",
+    featured: true,
+  },
+  {
     slug: "client-portfolio",
     title: "Client portfolio",
     client: "Client portfolio",

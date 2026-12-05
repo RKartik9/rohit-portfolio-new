@@ -47,7 +47,7 @@ export default function Footer() {
             <StatusDot className="mt-6 text-white/80">Available for new work</StatusDot>
           </div>
 
-          <div className="grid grid-cols-2 gap-8 text-sm sm:grid-cols-3 md:col-span-8">
+          <div className="grid grid-cols-2 gap-8 text-sm sm:grid-cols-4 md:col-span-8">
             <div>
               <p className="mb-4 text-white/45">Navigate</p>
               <ul className="space-y-2.5">
@@ -74,6 +74,18 @@ export default function Footer() {
                     <Link href={`/work/${p.slug}`} className="hover:text-accent">
                       {p.title}
                     </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p className="mb-4 text-white/45">Live</p>
+              <ul className="space-y-2.5">
+                {["kosha.rohitkartik.in", "gta.rohitkartik.in"].map((d) => (
+                  <li key={d}>
+                    <a href={`https://${d}`} target="_blank" rel="noopener noreferrer" className="hover:text-accent">
+                      {d}
+                    </a>
                   </li>
                 ))}
               </ul>
