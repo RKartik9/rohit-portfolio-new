@@ -8,7 +8,7 @@ export const site = {
   email: "rohit.kartik9@gmail.com",
   phone: "+91 83402 41584",
   phoneHref: "tel:+918340241584",
-  resume: "/Rohit_Kumar_Resume.pdf",
+  resume: "https://api.inboundr.co/l/resume",
   blog: "https://blogs.rohitkartik.in",
   formspree: "https://formspree.io/f/xblyarka",
   description:

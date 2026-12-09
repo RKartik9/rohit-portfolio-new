@@ -18,7 +18,7 @@ export default function ContactPage() {
     ...site.socials
       .filter((s) => s.href.startsWith("http"))
       .map((s) => ({ label: s.label, value: s.href.replace("https://", ""), href: s.href })),
-    { label: "Resume", value: "Download PDF", href: site.resume },
+    { label: "Resume", value: "View resume", href: site.resume },
   ];
 
   return (

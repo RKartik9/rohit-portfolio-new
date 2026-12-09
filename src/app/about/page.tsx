@@ -30,7 +30,7 @@ export default function AboutPage() {
       >
         <div className="flex flex-wrap gap-3">
           <Button href={site.resume} variant="dark" external>
-            Download resume
+            View resume
           </Button>
           <Button href="/contact" variant="outline">
             Get in touch
